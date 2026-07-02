@@ -1,0 +1,38 @@
+Hello Everyone
+ We are learning File I/O
+using Python
+ I like Programming in JAVAHello Everyone
+ We are learning File I/O
+using Python
+ I like Programming in python
+
+ class Circle:
+    def __init__(self,radius):
+        self.radius=radius
+    def area(self):
+        return (22/7)*self.radius**2
+    def perimeter(self):
+        return 2*(22/7)*self.radius
+    
+d=Circle(21)
+print(d.area())
+print(d.perimeter())
+class Employee:
+    def __init__(self,role,dept,sal):
+        self.role=role
+        self.dept=dept
+        self.sal=sal
+    def showDetails(self):
+        print("role ",self.role)
+        print("dept ",self.dept)
+        print("sal ",self.sal)
+
+class Engineer(Employee):
+     def __init__(self,name,age):
+         self.name=name
+         self.age=age
+         super().__init__("Engineer","IT",100000)
+# e1=Employee("TaxConsulant","Finance",300000)
+# e1.showDetails()
+eng1=Engineer("Sourabha",29)
+eng1.showDetails()
